@@ -6,7 +6,7 @@ import (
 	"image/color"
 	"time"
 
-	"spr/internal/monitoring"
+	"process-sita/internal/monitoring"
 
 	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/canvas"

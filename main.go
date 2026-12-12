@@ -1,7 +1,7 @@
 package main
 
 import (
-	"prs/internal/gui"
+	"process-sita/internal/gui"
 
 	"fyne.io/fyne/v2/app"
 )
