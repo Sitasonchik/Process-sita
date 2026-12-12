@@ -3,7 +3,7 @@ package gui
 import (
 	"fmt"
 
-	"spr/internal/monitoring"
+	"prs/internal/monitoring"
 
 	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/container"

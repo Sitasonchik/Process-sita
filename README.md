@@ -1,4 +1,4 @@
-# Process Miner
+# Process Sita
 
 A desktop system and process monitor built with Go and Fyne, inspired by htop.
 

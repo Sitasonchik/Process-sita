@@ -1,7 +1,7 @@
 package main
 
 import (
-	"spr/internal/gui"
+	"prs/internal/gui"
 
 	"fyne.io/fyne/v2/app"
 )
